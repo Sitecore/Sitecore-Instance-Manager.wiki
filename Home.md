@@ -1,1 +1,1 @@
-Welcome to the Sitecore-Instance-Manager wiki!
+# [README](/Sitecore/Sitecore-Instance-Manager)
