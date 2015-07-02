@@ -5,10 +5,7 @@
 The Advanced Settings dialog (`Ribbon` → `Settings` → `Advanced`) allows power user to configure SIM to fulfill one’s needs in more flexible way rather than regular settings. **Some settings are applied only after application restart**.
 
 ```
-#!txt
-Note 
-Changing these settings may lead to instability and app crash, so please do it only if you understand how to troubleshoot 
-possible issues. 
+Note, changing these settings may lead to instability and app crash, so please do it only if you understand how to troubleshoot possible issues. 
 ```
 
 ### App/Browsers/Backend
