@@ -1,4 +1,4 @@
-[← Documentation](Documentation)
+[← Home](https://github.com/Sitecore/Sitecore-Instance-Manager)
 
 # Support
 
