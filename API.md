@@ -36,6 +36,6 @@ Some most typical UI-related operations are aggregated in several static helper 
 
 It is an entry point for your extension, it allows creating custom buttons and menu items. 
 
-#### [Issues Tracker](https://bitbucket.org/alienlab/sitecore-instance-manager/issues?status=new&status=open)
+#### [Issues Tracker](https://github.com/Sitecore/Sitecore-Instance-Manager/issues)
 
 Please feel free to post your issues related to general tool behavior, UI or API to issues tracker. 
