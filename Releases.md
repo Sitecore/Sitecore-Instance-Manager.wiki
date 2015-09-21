@@ -1,9 +1,8 @@
 # Release Notes
 
-#### SIM 1.4 rev. 150921 (Update-1) and further releases 
+#### SIM 1.4 rev. 150921 (Update-1) and further releases
 
-SIM 1.4 rev. 150921 Update-1 and further releases are available as native GitHub releases here:  
-https://github.com/Sitecore/Sitecore-Instance-Manager/releases
+SIM 1.4 rev. 150921 Update-1 and further releases are available as native GitHub releases here: https://github.com/Sitecore/Sitecore-Instance-Manager/releases
 
 #### SIM 1.4 rev. 150618 released on June 18, 2015
 
