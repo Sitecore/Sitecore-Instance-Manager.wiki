@@ -228,12 +228,6 @@ Allows setting pattern that will be used for the root folder name during the ins
 
 Default value: `{ShortName}{ShortVersion}rev{Revision}`
 
-### App/Sys/AllowMultipleInstances
-
-If the setting value is 'false' then you won’t be able to run two copies of SIM in parallel. 
-
-Default value: `False`
-
 ### App/Sys/IsSingleThreaded
 
 If the setting value is 'true' then it allows performing the only one operation (dialog or wizard) in the moment, otherwise you can performing several different operations in parallel.
