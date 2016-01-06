@@ -211,9 +211,10 @@ Implement a command-line application that supports
     "deployments": {
       "web": {
         "local": {
-          "name": "patronus",
-          "host": "patronus.local",
-          "location": "C:\inetpub\wwwroot\patronus\Website"
+          "patronus": {
+            "host": "patronus.local",
+            "location": "C:\inetpub\wwwroot\patronus\Website"
+          }
         }
       },
       "sql": {
@@ -243,9 +244,10 @@ Implement a command-line application that supports
 {
   "web": {
     "local": {
-      "name": "patronus",
-      "host": "patronus.local",
-      "location": "C:\inetpub\wwwroot\patronus\Website"
+      "patronus": {
+        "host": "patronus.local",
+        "location": "C:\inetpub\wwwroot\patronus\Website"
+      }
     }
   },
   "sql": {
@@ -263,5 +265,57 @@ Implement a command-line application that supports
     "Patronus_tracking.contact"
   ]
 }
+```
 
+##### 17. Adding the local environment (it is global thing, no need to do that for every solution)
+
+```
+> sim env add testing 10.0.0.16 --web
+{ 
+  "success": true, 
+  "data": "added"
+}
+```
+
+##### 18. Checking the list of environments 
+
+```
+> sim env list
+{ 
+  "success": true, 
+  "data": {
+    "local": [ "web", "sql", "mongo" ],
+    "testing": [ "web" ]
+  }
+}
+```
+
+##### 19. Deploying to testing
+
+```
+> sim project deploy web testing --name patronus --host patronus.testing --location C:\inetpub\wwwroot\patronus\Website
+{ 
+  "success": true, 
+  "data": "deployed"
+}
+```
+
+##### 20. Checking status (partial)
+
+```
+> sim project --query "data.deployments.web"
+{
+  "local": {
+    "patronus": {
+      "host": "patronus.local",
+      "location": "C:\inetpub\wwwroot\patronus\Website"
+    }
+  },
+  "testing": {
+    "patronus": {
+      "host": "patronus.testing",
+      "location": "C:\inetpub\wwwroot\patronus\Website"
+    }
+  }
+}
 ```
