@@ -55,7 +55,11 @@ Implement a command-line application that supports
       "web": ""
     },
     "properties": {},
-    "deployments": {}
+    "deployments": {
+      "web": {},
+      "sql": {},
+      "mongo": []
+    }
   }
 }
 ```
@@ -90,7 +94,11 @@ Implement a command-line application that supports
         "hotfix": ""
       }
     },
-    "deployments": {}
+    "deployments": {
+      "web": {},
+      "sql": {},
+      "mongo": []
+    }
   }
 }
 ```
