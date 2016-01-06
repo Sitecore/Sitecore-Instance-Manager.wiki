@@ -75,7 +75,8 @@ Implement a command-line application that supports
 ```
 > sim project
 {
-  "success": true, "data": { 
+  "success": true, 
+  "data": { 
     "name": "patronus",
     "location": "C:\inetpub\wwwroot\patronus",
     "source": {
@@ -184,7 +185,8 @@ Implement a command-line application that supports
 ```
 > sim project
 {
-  "success": true, "data": { 
+  "success": true, 
+  "data": { 
     "name": "patronus",
     "location": "C:\inetpub\wwwroot\patronus",
     "source": {
@@ -222,6 +224,36 @@ Implement a command-line application that supports
       ]
     }
   }
+}
+
+```
+
+##### 16. Checking status (partial)
+
+```
+> sim project --query "data.deployments"
+{
+  "web": {
+    "local": {
+      "name": "patronus",
+      "host": "patronus.local",
+      "location": "C:\inetpub\wwwroot\patronus\Website"
+    }
+  },
+  "sql": {
+    "local": {
+      "Patronus_Core": "C:\inetpub\wwwroot\patronus\Databases\Patronus.Core.mdf",
+      "Patronus_Master": "C:\inetpub\wwwroot\patronus\Databases\Patronus.Master.mdf",
+      "Patronus_Web": "C:\inetpub\wwwroot\patronus\Databases\Patronus.Web.mdf",
+      "Patronus_Reporting": "C:\inetpub\wwwroot\patronus\Databases\Patronus.Reporting.mdf",
+    }
+  },
+  "mongo": [
+    "Patronus_analytics",
+    "Patronus_tracking.live",
+    "Patronus_tracking.history",
+    "Patronus_tracking.contact"
+  ]
 }
 
 ```
