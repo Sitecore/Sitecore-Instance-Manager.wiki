@@ -1,5 +1,3 @@
-## Log in Admin ##
-
 This feature allows to bypass Security settings of the locally installed Sitecore instance using single-time authentication token. This feature requires [Dynamic Compilation](http://msdn.microsoft.com/en-us/library/ms366723.aspx) to be turned on (it is turned on by default, but can be disabled on the production server).
 
 The logic is very simple:
