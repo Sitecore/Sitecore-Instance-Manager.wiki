@@ -18,6 +18,4 @@ Before troubleshooting SIM please make sure that you can install Sitecore using 
 ## Typical problems
 
 1. [Installation fails while Attaching databases processor](Troubleshooting-AttachingDatabases)
-1. [Refresh failed ... The type initializer for 'SIM.Products.Product' threw an exception.](Troubleshooting-RefreshFailed)
-1. [Deleting databases fails on Sitecore 7.5+](Troubleshooting-DeleteMongoFailed)
 1. `Retrieving the COM class factory for component with CLSID {2B72133B-3F5B-4602-8952-803546CE3344} failed due to the following error: 80040154 Class not registered` error may occur if IIS is not installed. 
