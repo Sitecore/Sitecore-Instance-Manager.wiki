@@ -13,7 +13,6 @@ Before troubleshooting SIM please make sure that you can install Sitecore using 
 1. [Integrated Security is not supported](KnownIssue-IntegratedSecurity)
 1. [HTTPS or IP-based bindings are not supported](KnownIssue-IpBindings)
 1. [SQL Server 2012 default user account is not supported](KnownIssue-SqlServerDefaultAccount)
-1. Deleting an instance may fail if Sitecore .exe installer was not ever used. Workaround: install [https://bitbucket.org/alienlab/sitecore-instance-manager/downloads/SitecoreCMS.reg](SitecoreCMS.reg)
 1. "You probably don't have necessary permissions set. Please try to click 'Grant' button before you proceed" this error may occur if the selected connection string does not have permissions for creating/deleting databases. 
 
 ## Typical problems
