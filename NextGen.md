@@ -4,13 +4,12 @@ aka SIM 2
 
 ### Description
 
-Implement a system to set up an control scaled Sitecore solution: several Sitecore instances deployed to different servers acting with different roles.
+Implement a system to set up scaled Sitecore solution: several Sitecore instances deployed to different servers acting with different roles.
 
 ### Requirements
 
 1. GIT-like Command-Line interface talking to public API
 2. JSON Manifest-driven system (one command creates/modifies manifest, another processes manifest)
-3. Different options for cross-server communication: via SQL Server, via "polling" HTTP (agent-to-controller), via "pushing" HTTP (controller-to-host)
 
 ### SETUP
 
