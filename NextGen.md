@@ -83,30 +83,30 @@ test1 MongoDB server is added.
 ### DEPLOY SOLUTION
 
 ```bat
-C:\Sitecore\Projects> mkdir MyProj
+C:\> mkdir MyProj
 
-C:\Sitecore\Projects> cd MyProj
+C:\> cd MyProj
 
-C:\Sitecore\Projects\MyProj> sim init
+C:\MyProj> sim init
 
 Sitecore solution has been created. 
 
-C:\Sitecore\Projects\MyProj> sim install      
+C:\MyProj> sim install      
      --platform 8.1
 		 
 Sitecore 8.1 Update-2 has been noted.
 
-C:\Sitecore\Projects\MyProj> sim install      
+C:\MyProj> sim install      
      --module Web Forms for Marketers
 		 
 Web Forms for Marketers 8.1 Update-1 (latest compatible) has been noted.
 
-C:\Sitecore\Projects\MyProj> sim install      
+C:\MyProj> sim install      
      --module ExM
 		 
 Email Experience Manager 3.3 Initial Release (latest compatible) has been noted.
 
-C:\Sitecore\Projects\MyProj> sim add-node      
+C:\MyProj> sim add-node      
      --name edit 
      --server local 
      --wwwroot website.edit      
@@ -116,7 +116,7 @@ C:\Sitecore\Projects\MyProj> sim add-node
 		 
 myproj.edit node (all-in-one; local; website.edit; data.edit) has been noted.
 
-C:\Sitecore\Projects\MyProj> sim add-node      
+C:\MyProj> sim add-node      
      --name www1 
      --server test2 
      --wwwroot D:\inetpub\wwwroot\myproj.www1      
@@ -126,7 +126,7 @@ C:\Sitecore\Projects\MyProj> sim add-node
 		 
 myproj.www1 node (all-in-one; test2; D:\inetpub\wwwroot\myproj.www1; /App_Data) has been noted.
 
-C:\Sitecore\Projects\MyProj> sim add-node 
+C:\MyProj> sim add-node 
      --name www2 
      --server test3 
      --wwwroot D:\inetpub\wwwroot\myproj.www1 
@@ -136,61 +136,61 @@ C:\Sitecore\Projects\MyProj> sim add-node
 		 
 myproj.www1 node (all-in-one; test3; D:\inetpub\wwwroot\myproj.www2; /App_Data) has been noted.
 
-C:\Sitecore\Projects\MyProj> sim map-sql 
+C:\MyProj> sim map-sql 
      --db core 
      --server test1
 		 
 core SQL database is mapped with test1 SQL server.
 
-C:\Sitecore\Projects\MyProj> sim map-sql 
+C:\MyProj> sim map-sql 
      --db master 
      --server local
 		 
 master SQL database is mapped with local SQL server.
 
-C:\Sitecore\Projects\MyProj> sim map-sql 
+C:\MyProj> sim map-sql 
      --db web 
      --server test1
 		 
 web SQL database is mapped with test1 SQL server.
 
-C:\Sitecore\Projects\MyProj> sim map-sql 
+C:\MyProj> sim map-sql 
      --db session 
      --server test1
 		 
 session SQL database is mapped with test1 SQL server.
 
-C:\Sitecore\Projects\MyProj> sim map-sql 
+C:\MyProj> sim map-sql 
      --db exm.dispatch 
      --server test1
 		 
 session SQL database is mapped with test1 SQL server.
 
-C:\Sitecore\Projects\MyProj> sim map-mongo 
+C:\MyProj> sim map-mongo 
      --db analytics 
      --server test1
 		 
 session SQL database is mapped with test1 MongoDB server.
 
-C:\Sitecore\Projects\MyProj> sim map-mongo 
+C:\MyProj> sim map-mongo 
      --db tracking.live 
      --server test1
 		 
 session SQL database is mapped with test1 MongoDB server.
 
-C:\Sitecore\Projects\MyProj> sim map-mongo 
+C:\MyProj> sim map-mongo 
      --db tracking.contact 
      --server test1
 		 
 session SQL database is mapped with test1 MongoDB server.
 
-C:\Sitecore\Projects\MyProj> sim map-mongo 
+C:\MyProj> sim map-mongo 
      --db tracking.history 
      --server local
 		 
 session SQL database is mapped with test1 MongoDB server.
 
-C:\Sitecore\Projects\MyProj>.sim
+C:\MyProj>.sim
 
 {
 	"platform": {
@@ -240,7 +240,7 @@ C:\Sitecore\Projects\MyProj>.sim
 	}
 }
 
-C:\Sitecore\Projects\MyProj> sim deploy
+C:\MyProj> sim deploy
 
 Solution has succesfully deployed.
 ```
