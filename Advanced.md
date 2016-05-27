@@ -250,12 +250,6 @@ Default value: `<empty>`
 
 Sample value: `notepad.exe`
 
-### App/Tools/VisualStudio/Version
-
-The version of Visual Studio to display correct project templates in the Custom Packages step. 
-
-Default value: `2012`
-
 ### App/UI/InstanceDoubleClick
 
 The handler for instance double click in Main Window instances list. The list of all available handlers can be found in the `App.xml` file. 
