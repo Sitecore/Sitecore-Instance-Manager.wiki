@@ -10,3 +10,8 @@ Our intention to use two branches:
 
 * develop - contains the latest version of source code
 * master - latest released version
+
+## Coding
+
+* C# 6 is supported now, all project is being migrated to C# 6.
+* Command line interface is evolving: all existing functionality is being replicated in command line UI; all new functionality must be implemented at least as command line: WPF UI is optional. 
