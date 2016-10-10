@@ -8,6 +8,6 @@ Unlike previous versions SQL Server 2012 by default uses virtual user account ca
 
 It is recommended to change user account to NETWORK SERVICE according to the [MSDN article](http://technet.microsoft.com/en-us/library/ms345578.aspx). After changing the user account you need to click the Grant button again.
 
-![Clipboarder.2014.11.17.png](https://bitbucket.org/repo/o5LRpy/images/91449432-Clipboarder.2014.11.17.png)
+![network service](https://cloud.githubusercontent.com/assets/2854666/19254639/ff310abe-8f98-11e6-9903-73a0fcfbd743.jpg)
 
 Also check [this solution](http://stackoverflow.com/questions/23533060/sitecore-sim-installation-permission-error/23625765#answer-38549587) from stackoverflow.
