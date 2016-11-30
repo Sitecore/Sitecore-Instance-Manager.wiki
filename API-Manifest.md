@@ -38,7 +38,7 @@ The mapping between distributive and manifest is done via proper file naming.
 
 #### Manifests Cache
 
-As long as SIM computes manifest (merges all manifest files for specific distributive into single manifest) the result is stored in the cache file `%APPDATA%\Sitecore\Sitecore Instance Manager\Caches\manifest.txt` which is useful to look in for troubleshooting. This means after each your change in manifest you should either:
+As long as SIM computes manifest (merges all manifest files for specific distributive into single manifest) the result is stored in the cache file `%APPDATA%\Sitecore\Sitecore Instance Manager\Caches\manifest.txt` which is useful to look in for troubleshooting. This means that any time you modify a manifest, you should either:
 
 * delete appropriate row in the file
 * delete the entire file
