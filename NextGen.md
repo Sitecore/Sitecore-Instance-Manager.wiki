@@ -20,66 +20,66 @@ C:\> sim setup
 		 
 Default profile has been created.
 
-C:\> sim setup-add-iis      
+C:\> sim server-add
      --name local 
      --address localhost
 		 
-local IIS server is added.
+local server (IIS) is added.
 
-C:\> sim setup-add-iis      
-     --name test1 
-     --address psstest1dk1.dk.sitecore.net      
-     --username titan\usr 
+C:\> sim server-add
+     --name srv1 
+     --address srv1.cloudapp.azure.net
+     --username srv1\usr1
      --password 12345
 		 
-test1 IIS server is added.
+srv1 server (IIS) is added.
 
-C:\> sim setup-add-iis      
+C:\> sim server-add
      --name test2 
-     --address psstest2dk1.dk.sitecore.net      
-     --username titan\usr 
+     --address srv2.cloudapp.azure.net
+     --username srv2\usr1
      --password 12345
 		 
-test1 IIS server is added.
+srv2 server (IIS) is added.
 
-C:\> sim setup-add-iis      
+C:\> sim server-add
      --name test3      
-     --address psstest3dk1.dk.sitecore.net      
-     --username titan\usr      
+     --address srv3.cloudapp.azure.net
+     --username srv3\usr1     
      --password 12345
 		 
-test1 IIS server is added.
+srv3 server (IIS) is added.
 
-C:\> sim setup-add-sql      
-     --name local 
+C:\> sim sql-add
+     --name local
      --address localhost\SQLEXPRESS      
      --username sa 
      --password 12345
 		 
-test1 SQL server is added.
+local SQL server is added.
 
-C:\> sim setup-add-sql      
-     --name test1 
-     --address psstest1dk1.dk.sitecore.net\MSSQL      
-     --username sa 
+C:\> sim sql-add
+     --name sql1
+     --address sql1.cloudapp.azure.net
+     --username sa
      --password 12345
 		 
-test1 SQL server is added.
+sql1 SQL server is added.
 
-C:\> sim setup-add-mongo      
-     --name local 
+C:\> sim mongo-add
+     --name local
      --address localhost
 		 
 local MongoDB server is added.
 
-C:\> sim setup-add-mongo 
-     --name test1 
-     --address psstest1dk1.dk.sitecore.net
+C:\> sim mongo-add 
+     --name mongo1
+     --address mongo1.cloudapp.azure.net
 		 
-test1 MongoDB server is added.
+mongo1 MongoDB server is added.
 ```
 
-### DEPLOY SOLUTION
+### CREATE SOLUTION
 
 ```bat
 C:\> mkdir MyProj
@@ -90,154 +90,168 @@ C:\MyProj> sim init
 
 Sitecore solution has been created. 
 
-C:\MyProj> sim install      
-     --platform 8.1
+C:\MyProj> sim platform-set 
+           --version 8.2.0
 		 
-Sitecore 8.1 Update-2 has been noted.
+Sitecore 8.2.0 has been noted.
 
-C:\MyProj> sim install      
-     --module Web Forms for Marketers
+C:\MyProj> sim module-add 
+           --name EXM --version 3.4.0
+
+Email Experience Manager 3.4.0 has been noted.
+
+C:\MyProj> sim instance-add
+           --name myproj.edit 
+           --server local 
+           --webroot website.edit      
+           --dataFolder /App_Data
+           --hosts edit.myproj.uat 
 		 
-Web Forms for Marketers 8.1 Update-1 (latest compatible) has been noted.
+myproj.edit instance (all-in-one; local; website.edit; data.edit) has been noted.
 
-C:\MyProj> sim install      
-     --module ExM
+C:\MyProj> sim instance-add      
+           --name myproj.www1 
+           --server srv1 
+           --webroot D:\inetpub\wwwroot\myproj.www1      
+           --dataFolder /App_Data 
+           --hosts www1.myproj.uat 
+           --role delivery
 		 
-Email Experience Manager 3.3 Initial Release (latest compatible) has been noted.
+myproj.www1 instance (all-in-one; srv1; D:\inetpub\wwwroot\myproj.www1; /App_Data) has been noted.
 
-C:\MyProj> sim add-node      
-     --name edit 
-     --server local 
-     --wwwroot website.edit      
-     --data data.edit 
-     --host edit.myproj.local 
-     --role all-in-one
+C:\MyProj> sim instance-add 
+           --name myproj.www2 
+           --server srv2 
+           --webroot D:\inetpub\wwwroot\myproj.www2
+           --dataFolder /App_Data 
+           --hosts www2.myproj.uat 
+           --role delivery
 		 
-myproj.edit node (all-in-one; local; website.edit; data.edit) has been noted.
+myproj.www2 instance (all-in-one; srv2; D:\inetpub\wwwroot\myproj.www2; /App_Data) has been noted.
 
-C:\MyProj> sim add-node      
-     --name www1 
-     --server test2 
-     --wwwroot D:\inetpub\wwwroot\myproj.www1      
-     --data /App_Data 
-     --host www1.myproj.local 
-     --role delivery
-		 
-myproj.www1 node (all-in-one; test2; D:\inetpub\wwwroot\myproj.www1; /App_Data) has been noted.
-
-C:\MyProj> sim add-node 
-     --name www2 
-     --server test3 
-     --wwwroot D:\inetpub\wwwroot\myproj.www1 
-     --data /App_Data 
-     --host www2.myproj.local 
-     --role delivery
-		 
-myproj.www1 node (all-in-one; test3; D:\inetpub\wwwroot\myproj.www2; /App_Data) has been noted.
-
-C:\MyProj> sim map-sql 
+C:\MyProj> sim map-sql
      --db core 
-     --server test1
+     --sql sql1
 		 
-core SQL database is mapped with test1 SQL server.
+core connection string is mapped with sql1 SQL Server.
 
 C:\MyProj> sim map-sql 
      --db master 
-     --server local
+     --sql local
 		 
-master SQL database is mapped with local SQL server.
+master connection string is mapped with local SQL Server.
 
 C:\MyProj> sim map-sql 
      --db web 
-     --server test1
+     --sql sql1
 		 
-web SQL database is mapped with test1 SQL server.
+web connection string is mapped with sql1 SQL Server.
 
 C:\MyProj> sim map-sql 
      --db session 
-     --server test1
+     --sql sql1
 		 
-session SQL database is mapped with test1 SQL server.
+session connection string is mapped with sql1 SQL Server.
 
 C:\MyProj> sim map-sql 
      --db exm.dispatch 
-     --server test1
+     --sql sql1
 		 
-session SQL database is mapped with test1 SQL server.
+session connection string is mapped with sql1 SQL Server.
 
 C:\MyProj> sim map-mongo 
      --db analytics 
-     --server test1
+     --mongo mongo1
 		 
-session SQL database is mapped with test1 MongoDB server.
+session connection string is mapped with mongo1 MongoDB server.
 
 C:\MyProj> sim map-mongo 
      --db tracking.live 
-     --server test1
+     --mongo mongo1
 		 
-session SQL database is mapped with test1 MongoDB server.
+tracking.live connection string is mapped with mongo1 MongoDB server.
 
 C:\MyProj> sim map-mongo 
      --db tracking.contact 
-     --server test1
+     --mongo mongo1
 		 
-session SQL database is mapped with test1 MongoDB server.
+tracking.contact connection string is mapped with mongo1 MongoDB server.
 
 C:\MyProj> sim map-mongo 
      --db tracking.history 
-     --server local
+     --mongo local
 		 
-session SQL database is mapped with test1 MongoDB server.
+tracking.history connection string is mapped with local MongoDB server.
 
 C:\MyProj>.sim
 
 {
 	"platform": {
-		"version": "8.0 Update-1",
-		"modules": {
-			"Web Forms for Marketers": "8.1 Update-1",
-			"Email Experience Manager": "3.3 Initial Release"
-		}
+		"version": "8.2.0",		
 	},
-	"nodes": {
+  "modules": {
+    "EXM": {
+      "version": "3.4.0"
+    }
+  },
+	"instances": {
 		"edit": {
 			"server": "local",
-			"host": "edit.myproj.local",
+			"host": "edit.myproj.uat",
 			"wwwroot": "website.edit",
 			"data": "data.edit",
 			"role": "all-in-one"
 		},
 		"www1": {
-			"server": "test2",
-			"host": "www1.myproj.local",
+			"server": "srv1",
+			"host": "www1.myproj.uat",
 			"wwwroot": "D:\inetpub\wwwroot\myproj.www1",
 			"data": "/App_Data",
 			"role": "delivery"
 		},
-		"www1": {
-			"server": "test3",
-			"host": "www2.myproj.local",
+		"www2": {
+			"server": "srv2",
+			"host": "www2.myproj.uat",
 			"wwwroot": "D:\inetpub\wwwroot\myproj.www2",
 			"data": "/App_Data",
 			"role": "delivery"
 		}
 	},
 	"databases": {
-		"sql": {
-			"core": "test1",
-			"master": "local",
-			"web": "test1",
-			"reporting": "test1",
-			"exm.dispatch": "test1",
-		},
-		"mongo": {
-			"analytics": "test1",
-			"tracking.live": "local",
-			"tracking.contact": "test1",
-			"tracking.history": "local",
-		},
+    "core": {
+      "sql": "sql1"
+    },
+    "master": {
+      "sql": "local"
+    },
+    "web": {
+      "sql": "sql1"
+    },
+    "reporting": {
+      "sql": "sql1"
+    },
+    "exm.dispatch": {
+      "sql": "sql1"
+    },
+    "analytics": {
+      "mongo": "mongo1"
+    },
+    "tracking.live": {
+      "mongo": "mongo1"
+    },
+    "tracking.contact": {
+      "mongo": "mongo1"
+    },
+    "tracking.history": {
+      "mongo": "local"
+    },
 	}
 }
+
+```
+### DEPLOY SOLUTION
+
+```bat
 
 C:\MyProj> sim deploy
 
