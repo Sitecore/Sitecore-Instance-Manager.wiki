@@ -15,8 +15,7 @@ Implement a system to set up scaled Sitecore solution: several Sitecore instance
 
 ```bat
 C:\> sim setup      
-     --wwwroot C:\inetpub\wwwroot 
-     --repository C:\Sitecore\Repository\8.0      
+     --defaultLocation C:\inetpub\wwwroot 
      --license C:\Sitecore\license.xml
 		 
 Default profile has been created.
