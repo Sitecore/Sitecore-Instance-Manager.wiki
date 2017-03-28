@@ -19,11 +19,17 @@ Implement a system to set up scaled Sitecore solution: several Sitecore instance
 * remote web/IIS servers, 
 * remote SQL/Mongo/Solr servers
 
-It should be possible to spin-up production-like test environment with many Sitecore instances having either only a dev laptop or a bunch of geographically-distributed servers. 
+It should be possible to spin-up production-like one or several test environments with many Sitecore instances in each having either only a dev laptop or a bunch of geographically-distributed servers. 
 
 **SIM 2.1** should expose [Sitecore Information Service](http://dl.sitecore.net/updater/info) to download necessary Sitecore versions on-the-fly.
 
 **SIM 2.2** should deliver backup/restore and export/import functionality on the solution-scale level. 
+
+## Format
+
+It is proposed to stick to command-line interface first, in 2.0 have only two major commands:
+* to create a solution manifest
+* to deploy - take a manifest and make a deployment
 
 ## Technical Challenges
 
