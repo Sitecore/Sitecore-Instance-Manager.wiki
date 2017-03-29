@@ -38,9 +38,9 @@ It is proposed to stick to command-line interface first, in 2.0 have only two ma
 3. SQL Database deployment
 4. Sitecore 9+ to avoid configuration hassle
 
-## MVP
+## Roadmap
 
-SIM 2.0.0 must be able to setup a VS-project-less solution with 1xCM and 2xCD instances on a dev laptop using 2 different local SQL Servers (one for core+web, another for master+reporting) and using single local instance of MongoDB and Solr. Manifest should be stored in the current dir. Supported Sitecore version 8.1.2+
+SIM 2.0.0 must be able to setup a VS-project-less solution with 1xCM and 2xCD instances on a dev laptop using 2 different local SQL Servers (one for core+web, another for master+reporting) and using single local instance of MongoDB and Solr. Manifest should be stored in the current dir. Supported Sitecore version 8.1.2+ with Configuration Roles.
 
 SIM 2.0.1 should add a list of all solutions created on the dev laptop i.e. manifests must be stored in a user folder or in user-defined one.
 
