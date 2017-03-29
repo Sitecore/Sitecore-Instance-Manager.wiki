@@ -37,3 +37,7 @@ It is proposed to stick to command-line interface first, in 2.0 have only two ma
 2. Website deployment (develop own or take existing one such as Octopus Deploy)
 3. SQL Database deployment
 4. Sitecore 9+ to avoid configuration hassle
+
+## MVP
+
+SIM 2.0.0 must be able to setup a VS-project-less solution with 1xCM and 2xCD instances on a dev laptop using 2 different local SQL Servers (one for core+web, another for master+reporting) and using single local instance of MongoDB and Solr. 
