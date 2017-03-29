@@ -40,12 +40,13 @@ It is proposed to stick to command-line interface first, in 2.0 have only two ma
 
 ## Roadmap
 
-SIM 2.0.0 must be able to setup a VS-project-less solution with 1xCM and 2xCD instances on a dev laptop using 2 different local SQL Servers (one for core+web, another for master+reporting) and using single local instance of MongoDB and Solr. Manifest should be stored in the current dir. Supported Sitecore version 8.1.2+ with Configuration Roles.
+**SIM 2.0.0** must be able to setup a VS-project-less solution with 1xCM and 2xCD instances on a dev laptop using 2 different local SQL Servers (one for core+web, another for master+reporting) and using single local instance of MongoDB and Solr. Manifest should be stored in the current dir. Supported Sitecore version 8.1.2+ with Configuration Roles.
+Target: **FY17Q4**
 
-SIM 2.0.1 should add a list of all solutions created on the dev laptop i.e. manifests must be stored in a user folder or in user-defined one.
+**SIM 2.0.1** should add a list of all solutions created on the dev laptop i.e. manifests must be stored in a user folder or in user-defined one.
 
-SIM 2.0.2 should add support of environments - ability to have several independent copies of the solution including on the same dev laptop.
+**SIM 2.0.2** should add support of environments - ability to have several independent copies of the solution including on the same dev laptop.
 
-SIM 2.0.3 should add support of remote SQL Server instances.
+*** SIM 2.0.3** should add support of remote SQL Server instances.
 
-SIM 2.0.4 should add support of remote IIS instances using IIS Administration API https://blogs.iis.net/adminapi
+**SIM 2.0.4** should add support of remote IIS instances using IIS Administration API https://docs.microsoft.com/en-us/iis-administration/
