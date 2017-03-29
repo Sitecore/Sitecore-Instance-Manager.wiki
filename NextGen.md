@@ -28,15 +28,19 @@ It should be possible to spin-up production-like one or several test environment
 ## Format
 
 It is proposed to stick to command-line interface first, in 2.0 have only two major commands:
-* to create a solution manifest
+* to create a solution manifest and solution lock file 
 * to deploy - take a manifest and make a deployment
 
-## Technical Challenges
+A solution manifest must not contain any connection strings, file paths etc. It must describe a solution configuration, number of servers, their roles and connections, but not the actual paths and connection strings. 
 
-1. Client-Server or All-in-one? Should SIM agent live on remote servers?
-2. Website deployment (develop own or take existing one such as Octopus Deploy)
-3. SQL Database deployment
-4. 8.1.2+ with Configuration Roles to avoid configuration hassle
+A solution lock file contains necessary variables for the manifest file e.g. paths and connection strings. 
+
+## Technical Aspects
+
+1. Not a Client-Server architecture. 
+2. 8.1.2+ with Configuration Roles to avoid configuration hassle.
+3. .NET 4.5 with further optional migration to .NET Core
+4. TDD
 
 ## Roadmap
 
