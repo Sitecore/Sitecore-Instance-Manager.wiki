@@ -47,6 +47,6 @@ Target: **FY17Q4**
 
 **SIM 2.0.2** should add support of environments - ability to have several independent copies of the solution including on the same dev laptop.
 
-*** SIM 2.0.3** should add support of remote SQL Server instances.
+**SIM 2.0.3** should add support of remote SQL Server instances.
 
 **SIM 2.0.4** should add support of remote IIS instances using IIS Administration API https://docs.microsoft.com/en-us/iis-administration/
