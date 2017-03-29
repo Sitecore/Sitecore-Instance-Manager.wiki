@@ -54,3 +54,8 @@ A solution lock file contains necessary variables for the manifest file e.g. pat
 **SIM 2.0.3** should add support of remote SQL Server instances.
 
 **SIM 2.0.4** should add support of remote IIS instances using IIS Administration API https://docs.microsoft.com/en-us/iis-administration/
+
+## TODO
+
+1. Existing solution - how to migrate to new format
+2. Development station - new solution: how to develop
