@@ -37,6 +37,7 @@ A solution lock file contains necessary variables for the manifest file e.g. pat
 
 ## Technical Aspects
 
+0. Command-line interface with no progress indication (workaround: realtime log viewer is monitoring log file)
 1. Not a Client-Server architecture. 
 2. 8.1.2+ with Configuration Roles to avoid configuration hassle.
 3. .NET 4.5 with further optional migration to .NET Core
