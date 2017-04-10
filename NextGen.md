@@ -8,7 +8,8 @@ Implement a system to set up scaled Sitecore solution: several Sitecore instance
 
 ## High-Level Overview
 
-**SIM 1.x** was designed for development environment and rapid Sitecore installation of any version. The main purpose was to improve PSS support ticket workflow to perform investigation on clean Sitecore instance of given version. So entire process was built around this subject: 
+**SIM 1.x** was designed for development environment and rapid Sitecore installation of any version. The main purpose was to improve PSS support ticket workflow to perform investigation on clean Sitecore instance of given version. So entire process was built around this subject. Main features:
+
 * bypass security - to save time on typing passwords
 * app pool state control - to simulate production conditions
 * installation of modules/packages/tweaks
