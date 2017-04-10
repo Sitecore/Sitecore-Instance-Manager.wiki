@@ -29,7 +29,7 @@ It should be possible to spin-up production-like one or several test environment
 
 It is proposed to stick to command-line interface first, in 2.0 have only two major commands:
 * to create a solution manifest and solution lock file 
-* to deploy - take a manifest and make a deployment
+* to deploy - take the manifest and lock file, and make a deployment
 
 A solution manifest must not contain any connection strings, file paths etc. It must describe a solution configuration, number of servers, their roles and connections, but not the actual paths and connection strings. 
 
