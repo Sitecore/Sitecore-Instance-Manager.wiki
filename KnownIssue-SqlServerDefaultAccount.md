@@ -1,8 +1,8 @@
 [← Troubleshooting](Troubleshooting)
 
-# Known Issue - SQL Server 2012 default user account is not supported
+# Known Issue - SQL Server 2012 or 2014 default user account is not supported
 
-Unlike previous versions SQL Server 2012 by default uses virtual user account called `NT SERVICE\MSSQLSERVER` which is not supported by .NET and therefore by SIM. 
+Unlike previous versions SQL Server 2012 and later by default uses virtual user account called `NT SERVICE\MSSQLSERVER` which is not supported by .NET and therefore by SIM. 
 
 ## Solution
 
