@@ -1,8 +1,9 @@
 # Documentation
 
-#### [Installation Guide](https://bitbucket.org/sitecore/sitecore-instance-manager/wiki/Installation)
+#### Installation
 
-Installation process is very simple and typically doesn't require any guidance, but review the document if you doubt. 
+SIM is distributed as a ClickOnce application published here:
+[https://dl.sitecore.net/updater/sim](https://dl.sitecore.net/updater/sim)
 
 #### [Advanced Settings](https://github.com/Sitecore/Sitecore-Instance-Manager/wiki/Advanced)
 
