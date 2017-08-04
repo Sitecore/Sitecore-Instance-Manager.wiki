@@ -6,11 +6,10 @@
 
 Like Sitecore CMS Sitecore Instance Manager uses pipelines idea for all complicated processes, but implements an idea as cascade pipeline processors that are dependent on each other. If the processor fails:
 
-* I doesn't run all dependent processors (so skip them)
-* It doesn't prevent any independent processors from being run
-* All failed and skipped processors can be run again when the underlying problem is solved
-
-The pipelines and processors are described in the Pipelines.config file that can be customized to meet specific needs. 
+* It prevents running dependent processors (declared as children)
+* It prevents running next steps
+* It doesn't prevent running any independent processors of the same step
+* All failed and skipped processors can be re-run when user manually fixes the problem
 
 // TODO: Expand this
 
