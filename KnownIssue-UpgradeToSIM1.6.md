@@ -3,7 +3,7 @@
 # Known Issue - Automatic upgrade to SIM 1.6 is not supported 
 
 **Description:**
-Build target plaform for ```SIM.Tool``` project was changed from 'x86' to 'AnyCPU(msil)'. Due to this modification, the application cannot be upgraded automatically using ClickOnce deployment technology.
+Build target platform for ```SIM.Tool``` project was changed from 'x86' to 'AnyCPU(msil)'. Due to this modification, the application cannot be upgraded automatically using ClickOnce deployment technology.
 
 The following error may appear:
 ```
