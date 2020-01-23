@@ -14,6 +14,7 @@ Before troubleshooting SIM please make sure that you can install Sitecore using 
 1. [HTTPS or IP-based bindings are not supported](KnownIssue-IpBindings)
 1. [SQL Server 2012 default user account is not supported](KnownIssue-SqlServerDefaultAccount)
 1. "You probably don't have necessary permissions set. Please try to click 'Grant' button before you proceed" this error may occur if the selected connection string does not have permissions for creating/deleting databases. 
+1. [Automatic upgrade to SIM 1.6 is not supported](KnownIssue-UpgradeToSIM1.6)
 
 ## Typical problems
 
