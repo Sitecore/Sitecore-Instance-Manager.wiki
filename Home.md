@@ -1,8 +1,8 @@
-# Sitecore Instance Manager (SIM 1.4)
+# Sitecore Instance Manager (SIM)
 
 ## Open Source
 
-SIM 1.4 was released as an open-source project, which means anybody can examine the source code, modify it locally or create a fork to distribute your own version or send pull requests. 
+SIM was released as an open-source project, which means anybody can examine the source code, modify it locally or create a fork to distribute your own version or send pull requests. 
 
 ## Branching
 
