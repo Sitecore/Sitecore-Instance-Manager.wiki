@@ -15,7 +15,7 @@ Before troubleshooting SIM please make sure that you can install Sitecore using 
 1. [SQL Server 2012 default user account is not supported](KnownIssue-SqlServerDefaultAccount)
 1. "You probably don't have necessary permissions set. Please try to click 'Grant' button before you proceed" this error may occur if the selected connection string does not have permissions for creating/deleting databases. 
 1. [Automatic upgrade to SIM 1.6 is not supported](KnownIssue-UpgradeToSIM1.6)
-2. [Sitecore environment can use only the default HTTPS port 443](KnownIssue-SitecoreUsesOnlyDefaultHTTPSport.md)
+2. [Sitecore environment can use only the default HTTPS port 443](KnownIssue-SitecoreUsesOnlyDefaultHTTPSport)
 
 ## Typical problems
 
