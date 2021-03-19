@@ -1,6 +1,13 @@
 You can install custom packages or packages related to Sitecore modules using SIM:
 ![Install Packages](https://user-images.githubusercontent.com/20965100/111779364-b6626e80-88be-11eb-95e1-664059fa816c.png)
 
+Using this feature you can install packages located under the 'Local Repository' folder defined in Settings.
+![Install Packages](https://user-images.githubusercontent.com/20965100/111783082-7f8e5780-88c2-11eb-9bd1-1ea11494313f.png)
+
+![Install Packages](https://user-images.githubusercontent.com/20965100/111783204-a5b3f780-88c2-11eb-81dc-f9dbd5fa3123.png)
+
+![Install Packages](https://user-images.githubusercontent.com/20965100/111783287-bb292180-88c2-11eb-90c1-d0bb7d2f125a.png)
+
 Under the hood a slightly different API is used to access different Sitecore versions in order to install a package:
 * For 8.2 and earlier, no authentication is needed.
 * For 9.0, authentication is implemented using Sitecore Services Client and .ASPXAUTH cookie.
