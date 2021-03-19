@@ -12,3 +12,10 @@ If SIM is unable to get authentication cookie, the following message will be dis
 In this case, you can try to use other credentials:
 
 ![Credentials](https://user-images.githubusercontent.com/20965100/111782109-515c4800-88c1-11eb-81dd-83a72c5b2399.png)
+
+If SIM is unable to get authentication Bearer token, the following message will be displayed:
+![Bearer token](https://user-images.githubusercontent.com/20965100/111782355-984a3d80-88c1-11eb-81cf-342196009010.png)
+
+In this case, you can try to use other Sitecore Identity Server URI and credentials:
+
+![Credentials](https://user-images.githubusercontent.com/20965100/111782518-c465be80-88c1-11eb-92e5-1e027d4e3974.png)
