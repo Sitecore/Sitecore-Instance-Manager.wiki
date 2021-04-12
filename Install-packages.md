@@ -21,7 +21,7 @@ In this case, you should enter other credentials to repeat the action:
 ![Credentials](https://user-images.githubusercontent.com/20965100/111782109-515c4800-88c1-11eb-81dd-83a72c5b2399.png)
 
 If SIM is unable to get authentication Bearer token, the following message will be displayed:
-![Bearer token](https://user-images.githubusercontent.com/20965100/111782355-984a3d80-88c1-11eb-81cf-342196009010.png)
+![Bearer token](https://user-images.githubusercontent.com/20965100/114353729-08bd4500-9b76-11eb-9723-0db8901b4a10.png)
 
 In this case, you should enter other Sitecore Identity Server URI and/or credentials to repeat the action:
 
