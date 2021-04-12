@@ -16,13 +16,13 @@ Under the hood a slightly different API is used to access different Sitecore ver
 If SIM is unable to get authentication cookie, the following message will be displayed:
 ![Authentication cookie](https://user-images.githubusercontent.com/20965100/111781994-2a057b00-88c1-11eb-98ac-e2219ee5ab9a.png)
 
-In this case, you can try to use other credentials:
+In this case, you should enter other credentials to repeat the action:
 
 ![Credentials](https://user-images.githubusercontent.com/20965100/111782109-515c4800-88c1-11eb-81dd-83a72c5b2399.png)
 
 If SIM is unable to get authentication Bearer token, the following message will be displayed:
 ![Bearer token](https://user-images.githubusercontent.com/20965100/111782355-984a3d80-88c1-11eb-81cf-342196009010.png)
 
-In this case, you can try to use other Sitecore Identity Server URI and credentials:
+In this case, you should enter other Sitecore Identity Server URI and/or credentials to repeat the action:
 
 ![Credentials](https://user-images.githubusercontent.com/20965100/111782518-c465be80-88c1-11eb-92e5-1e027d4e3974.png)
