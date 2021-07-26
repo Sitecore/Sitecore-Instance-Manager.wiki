@@ -3,7 +3,7 @@
 #### Installation
 
 SIM is distributed as a ClickOnce application published here:
-[http://dl.sitecore.net/updater/sim](http://dl.sitecore.net/updater/sim)
+[http://dl.sitecore.net/updater/sim](http://dl.sitecore.net/updater/sim/v2)
 
 #### [Advanced Settings](https://github.com/Sitecore/Sitecore-Instance-Manager/wiki/Advanced)
 
