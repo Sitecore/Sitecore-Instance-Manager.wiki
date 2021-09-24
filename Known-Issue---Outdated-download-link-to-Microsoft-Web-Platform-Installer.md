@@ -1,6 +1,6 @@
 [← Troubleshooting](Troubleshooting)
 
-# Known Issue - Outdated Download Links in Prerequisites.json
+# Known Issue - Outdated download link to Microsoft Web Platform Installer
 
 The following known issue may occur when installing Sitecore 9.1.0 rev. 001564 - Sitecore 10.1.0 rev. 005207:
 
