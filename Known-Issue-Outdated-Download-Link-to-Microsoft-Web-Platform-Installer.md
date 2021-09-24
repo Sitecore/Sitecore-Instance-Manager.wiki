@@ -27,6 +27,28 @@ with the following URL:
             "DefaultValue": "https://go.microsoft.com/fwlink/?LinkId=287166"
         }
 
-2. Save the changes.
+2. Find the 'DotNetFrameworkDownload' section.
 
-3. Start installation again and select 'Yes' when the dialog box about overwriting existing path of unpacked installation package occurs.
+Replace the existing download URL in the 'DefaultValue' line:
+
+```
+	"DotNetFrameworkDownload": {
+		"Type": "String",
+		"Description": "Download location of .net framework",
+		"DefaultValue": "https://download.microsoft.com/download/6/E/4/6E48E8AB-DC00-419E-9704-06DD46E5F81D/NDP472-KB4054530-x86-x64-AllOS-ENU.exe"
+	},
+```
+
+with the following URL:
+
+```
+	"DotNetFrameworkDownload": {
+		"Type": "String",
+		"Description": "Download location of .net framework",
+		"DefaultValue": "http://go.microsoft.com/fwlink/?linkid=863265"
+	},
+```
+
+3. Save the changes.
+
+4. Start the installation again and select 'Yes' when the dialog box about overwriting the existing path of the unpacked installation package occurs.
