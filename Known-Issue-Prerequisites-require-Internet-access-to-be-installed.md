@@ -20,7 +20,7 @@ The Prerequisites.json file contains a list of tasks that are run when the prere
 
     **Note:** the Prerequisites.json file for Sitecore 9.1.0 rev. 001564 - Sitecore 10.1.0 rev. 005207 contains the outdated link to the Microsoft Web Platform Installer 5.0. For more details, refer to the following known issue:
 
-    [https://github.com/Sitecore/Sitecore-Instance-Manager/wiki/Known-Issue-Outdated-download-link-to-Microsoft-Web-Platform-Installer](https://github.com/Sitecore/Sitecore-Instance-Manager/wiki/Known-Issue-Outdated-download-link-to-Microsoft-Web-Platform-Installer)
+    [https://github.com/Sitecore/Sitecore-Instance-Manager/wiki/Known-Issue-Outdated-download-links-in-Prerequisites.json](https://github.com/Sitecore/Sitecore-Instance-Manager/wiki/Known-Issue-Outdated-download-links-in-Prerequisites.json)
 
 2. Download the [SQL PowerShell module](https://docs.microsoft.com/en-us/sql/powershell/download-sql-server-ps-module?view=sql-server-2017).
 
