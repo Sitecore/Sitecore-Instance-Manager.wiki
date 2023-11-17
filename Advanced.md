@@ -32,7 +32,7 @@ Default value: `<empty>`
 
 Sample value: `\\myserver\Installs\Sitecores\Sitecore 7.1|\\myserver\Installs\Sitecores\Sitecore 7.2`
 
-### App/Downloader/ParallelThreads`
+### App/Downloader/ParallelThreads
 
 The setting value defines maximum amount of parallel downloading threads that are used for downloading Sitecore versions from dev.sitecore.net.
 
@@ -44,7 +44,7 @@ The setting value defines the timeout in hours for the whole set of files downlo
 
 Default value: `24`
 
-### App/Downloader8/ParallelThreads`
+### App/Downloader8/ParallelThreads
 
 The setting value defines exact amount of parallel downloading threads that are used for downloading single Sitecore distributive file from DEV.sitecore.net. This means that one 240MB file will be split into 4 (default) chunks of 60MB which are downloaded concurrently which may result into 4 times faster.
 
