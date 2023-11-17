@@ -26,7 +26,7 @@ Sample values: `chrome`, `iexplore`, `firefox`
 
 ### App/Downloader/ExternalRepository 
 
-The setting value defines pipe-separated list of network share address that store Sitecore installation packages. If set then in Download Sitecore Versions Wizard it will copy the files from this location instead of SDN if manages to find the appropriate file there.
+The setting value defines pipe-separated list of network share address that store Sitecore installation packages. If set then in Download Sitecore Versions Wizard it will copy the files from this location instead of dev.sitecore.net if manages to find the appropriate file there.
 
 Default value: `<empty>`
 
@@ -34,31 +34,13 @@ Sample value: `\\myserver\Installs\Sitecores\Sitecore 7.1|\\myserver\Installs\Si
 
 ### App/Downloader/ParallelThreads`
 
-The setting value defines maximum amount of parallel downloading threads that are used for downloading Sitecore versions from SDN.
+The setting value defines maximum amount of parallel downloading threads that are used for downloading Sitecore versions from dev.sitecore.net.
 
 Default value: `4`
 
-### App/Downloader/SDN/UserName
-
-The setting value defines the user name for SDN credentials.
-
-Default value: `<empty>`
-
-### App/Downloader/SDN/Password
-
-The setting value defines the password for SDN credentials.
-
-Default value: `<empty>`
-
-### App/Downloader/SDN/IndexUrl
-
-The setting value defines the URL that stores the list of available SDN downloads.
-
-Default value: `http://dl.sitecore.net/updater/1.1/sim/products.txt`
-
 ### App/Downloader/TotalTimeoutHours
 
-The setting value defines the timeout in hours for the whole set of files downloaded from SDN.
+The setting value defines the timeout in hours for the whole set of files downloaded from dev.sitecore.net.
 
 Default value: `24`
 
@@ -67,12 +49,6 @@ Default value: `24`
 The setting value defines exact amount of parallel downloading threads that are used for downloading single Sitecore distributive file from DEV.sitecore.net. This means that one 240MB file will be split into 4 (default) chunks of 60MB which are downloaded concurrently which may result into 4 times faster.
 
 Default value: `4`
-
-### App/Downloader8/SDN/IndexUrl
-
-The setting value defines the URL that stores the list of available DEV.sitecore.net downloads.
-
-Default value: `http://dl.sitecore.net/updater/1.1/sim/products8.txt`
 
 ### App/Install/Default/AppPoolMode
 
@@ -344,13 +320,13 @@ Default value: `<empty>`
 
 ### Core/Web/Download/BufferSize
 
-The setting value defines the size in KB for single file downloaded from SDN.
+The setting value defines the size in KB for single file downloaded from dev.sitecore.net.
 
 Default value: `4096`
 
 ### Core/Web/Download/TimeoutMinutes
 
-The setting value defines the timeout in minutes for single file downloaded from SDN.
+The setting value defines the timeout in minutes for single file downloaded from dev.sitecore.net.
 
 Default value: `120`
 
