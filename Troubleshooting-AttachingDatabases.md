@@ -34,5 +34,5 @@ SQL Server cannot modify the database file due to insufficient access rights to 
 
 #### Solution
 
-1. Find out what user account is used by that SQL Server instance. See [screenshot 1](Troubleshooting-Screenshot-1.png).
-2. Verify that the user account (typically it is `NETWORK SERVICE`) has full access rights `Full control` to your [Instances Root](Manual#InstancesRoot) folder (typically it is `C:\inetpub\wwwroot`) and to the database .MDF file. See [screenshot 2](Troubleshooting-Screenshot-2.png).
+1. Find out what user account is used by that SQL Server instance.
+2. Verify that the user account (typically it is `NETWORK SERVICE`) has full access rights `Full control` to your [Instances Root](Manual#InstancesRoot) folder (typically it is `C:\inetpub\wwwroot`) and to the database .MDF file.
